@@ -27,4 +27,4 @@ npm run build    # writes one HTML page per tool into dist/, to be served under 
 - [ImageTracer.js](https://github.com/jankovicsandras/imagetracerjs) (Unlicense) traces SVGs
 - [exifr](https://github.com/MikeKovarik/exifr) and [fflate](https://github.com/101arrowz/fflate) (MIT) read photo details and pack ZIPs
 
-If these saved you time, you can [buy me a coffee](https://buymeacoffee.com/iabnormal). MIT licensed.
+If these saved you time, you can [buy me a coffee](https://ko-fi.com/iabnormal). MIT licensed.
